@@ -43,4 +43,4 @@ It auto-generates a full tag list from the genres already assigned to the releas
 
 ##
 
-<sub>Star this repo if you like the project :)</sub>
+Star this repo if you like the project :)
