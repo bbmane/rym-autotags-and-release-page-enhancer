@@ -218,11 +218,11 @@
 
         /* TAGS */
     .my_catalog_tags .tag_dlg {
-        width: 800px !important;
+        width: 680px !important;
     }
     
     input.tag_tags {
-        width: 740px !important;
+        width: 100% !important;
     }
 
 }
