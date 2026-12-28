@@ -1,5 +1,9 @@
 # Changelog
 
+## ✨ 2026-12-28
+### Updated
+- Genre tree till the most recent addition, _"Norteño banda"_
+
 ## ✨ 2026-10-10
 ### Updated
 - Genre tree till the most recent addition, _"Tongan Music"_
