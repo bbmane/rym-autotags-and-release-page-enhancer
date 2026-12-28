@@ -1,4 +1,23 @@
-(() => {
+(async () => {
+  // 0. Auto-expand sections
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const buttons = [...document.querySelectorAll('a.page_genre_index_hierarchy_item_expand')];
+  const mancanti = [];
+
+  for (const [i, btn] of buttons.entries()) {
+    const li = btn.closest('li.page_genre_index_hierarchy_item');
+    const caricato = () => li.querySelector('ul.hierarchy_list');
+    if (caricato()) continue;
+
+    btn.click();
+    for (let t = 0; t < 40 && !caricato(); t++) await sleep(250);
+    if (!caricato()) mancanti.push(li.querySelector('h2 a').textContent);
+
+    console.log(`Espansione ${i + 1}/${buttons.length}`);
+    await sleep(1500);
+  }
+  if (mancanti.length) console.warn('Non caricati:', mancanti);
+  
   const childrenMap = new Map(); // parent -> Set(children)
   const parentMap = new Map();   // child -> parent
   const genreOrder = [];        // Mantiene l'ordine esatto di comparsa nel DOM
